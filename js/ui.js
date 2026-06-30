@@ -1,0 +1,3 @@
+function cambiarPantalla(id){
+
+}
